@@ -1,0 +1,48 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of `go build`
+*.out
+
+# Go build cache & modules
+/bin/
+/build/
+/dist/
+/target/
+/vendor/
+/*.log
+
+# IDE/editor specific
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# macOS/Linux system files
+.DS_Store
+Thumbs.db
+
+# SQLC generated files (if you want to ignore them)
+# Uncomment if you generate code locally but don't commit
+# db/sqlc/
+# src/database/sqlc/
+
+# Env / secrets
+.env
+.env.*
+*.key
+*.pem
+
+# Coverage
+coverage.out
+cover.out
+
+# Debugging
+debug.test
